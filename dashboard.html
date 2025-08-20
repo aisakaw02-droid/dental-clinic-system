@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - IZ Dental Clinic</title>
+</head>
+<body>
+    <h2>👨‍⚕️ IZ Dental Clinic</h2>
+    <p>مرحبًا يا دكتور</p>
+
+    <ul>
+        <li><a href="patients.html">➕ إضافة مريض جديد</a></li>
+        <li><a href="invoices.html">🧾 الفواتير</a></li>
+        <li><a href="expenses.html">💰 المصاريف</a></li>
+        <li><a href="reports.html">📊 التقارير</a></li>
+    </ul>
+
+    <button onclick="logout()">تسجيل الخروج</button>
+
+    <script>
+        function logout() {
+            localStorage.clear();
+            window.location.href = "login.html";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إضافة مريض - IZ Dental Clinic</title>
+</head>
+<body>
+    <h2>➕ إضافة مريض جديد</h2>
+
+    <form id="patientForm">
+        <label>👤 الاسم:</label><br>
+        <input type="text" id="name" required><br><br>
+
+        <label>📱 الهاتف:</label><br>
+        <input type="text" id="phone" required><br><br>
+
+        <label>🎂 السن:</label><br>
+        <input type="number" id="age"><br><br>
+
+        <label>🏠 العنوان:</label><br>
+        <input type="text" id="address"><br><br>
+
+        <label>📜 التاريخ المرضي:</label><br>
+        <textarea id="history"></textarea><br><br>
+
+        <label>🩺 التشخيص:</label><br>
+        <textarea id="diagnosis"></textarea><br><br>
+
+        <button type="submit">💾 حفظ المريض</button>
+    </form>
+
+    <p><a href="dashboard.html">⬅ الرجوع للوحة التحكم</a></p>
+
+    <script src="app.js"></script>
+</body>
+</html>
